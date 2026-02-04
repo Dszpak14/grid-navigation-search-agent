@@ -1,0 +1,346 @@
+================================================================================
+EXPERIMENTAL RESULTS ANALYSIS
+================================================================================
+
+
+================================================================================
+Grid Size: 10x10
+================================================================================
+
+BFS Results:
+--------------------------------------------------------------------------------
+  Steps (path length):
+    Mean: 18.00
+    Min:  18
+    Max:  18
+    Std:  0.00
+
+  Total Cost:
+    Mean: 98.2418
+    Min:  85.0396
+    Max:  112.5565
+    Std:  10.2573
+
+  Expanded States:
+    Mean: 99.00
+    Min:  99
+    Max:  99
+    Std:  0.00
+
+  Max Frontier Size:
+    Mean: 19.00
+    Min:  19
+    Max:  19
+    Std:  0.00
+
+  Runtime (ms):
+    Mean: 0.2684
+    Min:  0.2599
+    Max:  0.2880
+    Std:  0.0080
+
+DFS Results:
+--------------------------------------------------------------------------------
+  Steps (path length):
+    Mean: 90.00
+    Min:  90
+    Max:  90
+    Std:  0.00
+
+  Total Cost:
+    Mean: 493.3833
+    Min:  457.7172
+    Max:  527.6425
+    Std:  24.0741
+
+  Expanded States:
+    Mean: 90.00
+    Min:  90
+    Max:  90
+    Std:  0.00
+
+  Max Frontier Size:
+    Mean: 82.00
+    Min:  82
+    Max:  82
+    Std:  0.00
+
+  Runtime (ms):
+    Mean: 0.2490
+    Min:  0.2270
+    Max:  0.3121
+    Std:  0.0304
+
+UCS Results:
+--------------------------------------------------------------------------------
+  Steps (path length):
+    Mean: 18.00
+    Min:  18
+    Max:  18
+    Std:  0.00
+
+  Total Cost:
+    Mean: 61.8145
+    Min:  50.0246
+    Max:  74.1950
+    Std:  8.2606
+
+  Expanded States:
+    Mean: 98.20
+    Min:  96
+    Max:  99
+    Std:  1.03
+
+  Max Frontier Size:
+    Mean: 20.70
+    Min:  18
+    Max:  23
+    Std:  1.64
+
+  Runtime (ms):
+    Mean: 0.3234
+    Min:  0.3080
+    Max:  0.3562
+    Std:  0.0138
+
+
+Algorithm Comparison:
+--------------------------------------------------------------------------------
+  Average Total Cost:
+    BFS: 98.2418
+    DFS: 493.3833
+    UCS: 61.8145
+
+  Average Steps:
+    BFS: 18.00
+    DFS: 90.00
+    UCS: 18.00
+
+
+================================================================================
+Grid Size: 25x25
+================================================================================
+
+BFS Results:
+--------------------------------------------------------------------------------
+  Steps (path length):
+    Mean: 48.00
+    Min:  48
+    Max:  48
+    Std:  0.00
+
+  Total Cost:
+    Mean: 257.7570
+    Min:  218.0331
+    Max:  296.1584
+    Std:  25.8425
+
+  Expanded States:
+    Mean: 624.00
+    Min:  624
+    Max:  624
+    Std:  0.00
+
+  Max Frontier Size:
+    Mean: 49.00
+    Min:  49
+    Max:  49
+    Std:  0.00
+
+  Runtime (ms):
+    Mean: 1.9772
+    Min:  1.8699
+    Max:  2.2509
+    Std:  0.1181
+
+DFS Results:
+--------------------------------------------------------------------------------
+  Steps (path length):
+    Mean: 624.00
+    Min:  624
+    Max:  624
+    Std:  0.00
+
+  Total Cost:
+    Mean: 3429.6446
+    Min:  3300.9447
+    Max:  3501.9261
+    Std:  67.9222
+
+  Expanded States:
+    Mean: 624.00
+    Min:  624
+    Max:  624
+    Std:  0.00
+
+  Max Frontier Size:
+    Mean: 577.00
+    Min:  577
+    Max:  577
+    Std:  0.00
+
+  Runtime (ms):
+    Mean: 2.5933
+    Min:  2.4102
+    Max:  2.9881
+    Std:  0.1739
+
+UCS Results:
+--------------------------------------------------------------------------------
+  Steps (path length):
+    Mean: 48.40
+    Min:  48
+    Max:  50
+    Std:  0.84
+
+  Total Cost:
+    Mean: 160.5790
+    Min:  152.3639
+    Max:  171.1845
+    Std:  6.1905
+
+  Expanded States:
+    Mean: 623.80
+    Min:  623
+    Max:  624
+    Std:  0.42
+
+  Max Frontier Size:
+    Mean: 56.20
+    Min:  53
+    Max:  64
+    Std:  2.97
+
+  Runtime (ms):
+    Mean: 2.3023
+    Min:  2.2471
+    Max:  2.4118
+    Std:  0.0520
+
+
+Algorithm Comparison:
+--------------------------------------------------------------------------------
+  Average Total Cost:
+    BFS: 257.7570
+    DFS: 3429.6446
+    UCS: 160.5790
+
+  Average Steps:
+    BFS: 48.00
+    DFS: 624.00
+    UCS: 48.40
+
+
+================================================================================
+Grid Size: 50x50
+================================================================================
+
+BFS Results:
+--------------------------------------------------------------------------------
+  Steps (path length):
+    Mean: 98.00
+    Min:  98
+    Max:  98
+    Std:  0.00
+
+  Total Cost:
+    Mean: 529.7831
+    Min:  489.5585
+    Max:  592.2909
+    Std:  29.2038
+
+  Expanded States:
+    Mean: 2499.00
+    Min:  2499
+    Max:  2499
+    Std:  0.00
+
+  Max Frontier Size:
+    Mean: 99.00
+    Min:  99
+    Max:  99
+    Std:  0.00
+
+  Runtime (ms):
+    Mean: 8.3709
+    Min:  8.0452
+    Max:  8.6510
+    Std:  0.2041
+
+DFS Results:
+--------------------------------------------------------------------------------
+  Steps (path length):
+    Mean: 2450.00
+    Min:  2450
+    Max:  2450
+    Std:  0.00
+
+  Total Cost:
+    Mean: 13510.0944
+    Min:  13288.8607
+    Max:  13776.1911
+    Std:  159.5054
+
+  Expanded States:
+    Mean: 2450.00
+    Min:  2450
+    Max:  2450
+    Std:  0.00
+
+  Max Frontier Size:
+    Mean: 2402.00
+    Min:  2402
+    Max:  2402
+    Std:  0.00
+
+  Runtime (ms):
+    Mean: 31.0345
+    Min:  24.3220
+    Max:  65.0113
+    Std:  12.1709
+
+UCS Results:
+--------------------------------------------------------------------------------
+  Steps (path length):
+    Mean: 99.60
+    Min:  98
+    Max:  102
+    Std:  1.58
+
+  Total Cost:
+    Mean: 320.0931
+    Min:  304.9114
+    Max:  332.2582
+    Std:  9.4642
+
+  Expanded States:
+    Mean: 2497.40
+    Min:  2487
+    Max:  2499
+    Std:  3.78
+
+  Max Frontier Size:
+    Mean: 115.40
+    Min:  111
+    Max:  124
+    Std:  4.70
+
+  Runtime (ms):
+    Mean: 10.2628
+    Min:  9.9154
+    Max:  10.7002
+    Std:  0.2029
+
+
+Algorithm Comparison:
+--------------------------------------------------------------------------------
+  Average Total Cost:
+    BFS: 529.7831
+    DFS: 13510.0944
+    UCS: 320.0931
+
+  Average Steps:
+    BFS: 98.00
+    DFS: 2450.00
+    UCS: 99.60
+

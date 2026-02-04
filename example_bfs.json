@@ -1,0 +1,71 @@
+{
+  "algorithm": "bfs",
+  "m": 5,
+  "n": 5,
+  "start": [
+    0,
+    0
+  ],
+  "goal": [
+    4,
+    4
+  ],
+  "min_cost": 1.0,
+  "max_cost": 5.0,
+  "seed": 42,
+  "path": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ]
+  ],
+  "actions": [
+    "DOWN",
+    "DOWN",
+    "DOWN",
+    "DOWN",
+    "RIGHT",
+    "RIGHT",
+    "RIGHT",
+    "RIGHT"
+  ],
+  "steps": 8,
+  "total_cost": 26.2735,
+  "expanded_states": 24,
+  "generated_nodes": 41,
+  "max_frontier_size": 9,
+  "runtime_ms": 0.1204,
+  "status": "success"
+}

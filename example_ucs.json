@@ -1,0 +1,71 @@
+{
+  "algorithm": "ucs",
+  "m": 5,
+  "n": 5,
+  "start": [
+    0,
+    0
+  ],
+  "goal": [
+    4,
+    4
+  ],
+  "min_cost": 1.0,
+  "max_cost": 5.0,
+  "seed": 42,
+  "path": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      4
+    ]
+  ],
+  "actions": [
+    "RIGHT",
+    "DOWN",
+    "RIGHT",
+    "RIGHT",
+    "DOWN",
+    "RIGHT",
+    "DOWN",
+    "DOWN"
+  ],
+  "steps": 8,
+  "total_cost": 16.3415,
+  "expanded_states": 24,
+  "generated_nodes": 26,
+  "max_frontier_size": 7,
+  "runtime_ms": 0.088,
+  "status": "success"
+}
